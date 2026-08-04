@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cheat Engine Remake</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%,#00d4ff33,transparent 35%),
+radial-gradient(circle at 80% 30%,#8a2be233,transparent 35%),
+radial-gradient(circle at 50% 90%,#00ff9933,transparent 40%);
+filter:blur(80px);
+z-index:-2;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 10%;
+backdrop-filter:blur(20px);
+background:rgba(255,255,255,.03);
+border-bottom:1px solid rgba(255,255,255,.08);
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#00d4ff;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:30px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00d4ff;
+}
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:30px;
+}
+
+.hero h1{
+font-size:70px;
+margin-bottom:20px;
+background:linear-gradient(90deg,#00d4ff,#00ff88,#9b5cff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+color:#b6bfd6;
+font-size:18px;
+line-height:1.7;
+}
+
+.buttons{
+margin-top:40px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:18px 40px;
+border-radius:12px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.download{
+background:linear-gradient(90deg,#00d4ff,#00ff88);
+color:#000;
+}
+
+.download:hover{
+transform:translateY(-5px);
+box-shadow:0 15px 40px #00d4ff66;
+}
+
+.github{
+border:2px solid #00d4ff;
+color:white;
+}
+
+.github:hover{
+background:#00d4ff22;
+}
+
+.donate-btn{
+    background:#0070ba;
+    color:white;
+    border:none;
+    padding:16px 32px;
+    font-size:18px;
+    font-weight:bold;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.donate-btn:hover{
+    background:#005ea6;
+    transform:translateY(-3px);
+}
+
+.showcase{
+    padding:100px 8%;
+}
+
+.showcase h2{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:48px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:30px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:18px;
+    transition:.35s;
+    border:1px solid rgba(255,255,255,.1);
+}
+
+.gallery img:hover{
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 25px 60px rgba(0,255,255,.25);
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+padding:100px 10%;
+}
+
+.card{
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border-radius:20px;
+padding:35px;
+transition:.35s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#00d4ff;
+}
+
+.card h2{
+margin-bottom:15px;
+color:#00d4ff;
+}
+
+.card p{
+color:#c8d2e8;
+line-height:1.7;
+}
+
+footer{
+padding:60px;
+text-align:center;
+color:#8a93a8;
+}
+
+.glow{
+position:absolute;
+width:500px;
+height:500px;
+background:#00d4ff22;
+filter:blur(120px);
+border-radius:50%;
+top:-150px;
+right:-100px;
+z-index:-1;
+}
+</style>
+
+</head>
+<body>
+
+<div class="glow"></div>
+
+<header>
+
+<div class="logo">
+Cheat Engine Remake
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#features">Features</a>
+<a href="#download">Download</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Powerful. Fast. Modern.</h1>
+
+<p>
+Download the latest version of Cheat Engine Remake with a single click.
+Clean interface, fast installer, and regular updates Version 1.0.0 Beta
+</p>
+
+<div class="buttons">
+
+<a class="btn download" href="Setup.lnk" download>
+⬇ Download
+</a>
+
+<a class="btn github" href="#">
+Documentation
+</a>
+
+<section class="donate">
+    <h2>Support the Project</h2>
+    <p>If you enjoy this project, you can help support future updates.</p>
+
+    <a href="https://paypal.me/martin3831"
+       target="_blank"
+       class="donate-btn">
+       ❤️ Donate with PayPal
+    </a>
+</section>
+
+</div>
+
+
+
+
+</div>
+
+<section class="showcase">
+
+    <h2>Project Showcase</h2>
+
+    <div class="gallery">
+
+        <img src="Capture.JPG" alt="Screenshot 1">
+
+    </div>
+
+</section>
+
+</section>
+
+
+
+</section>
+
+<div class="card">
+<h2>⚡ Fast</h2>
+<p>Lightweight installer and quick launch.</p>
+</div>
+
+<div class="card">
+<h2>🔒 Secure</h2>
+<p>Built with safety and reliability in mind.</p>
+</div>
+
+<div class="card">
+<h2>🚀 Modern UI</h2>
+<p>Beautiful interface with smooth animations.</p>
+</div>
+
+</section>
+
+
+
+<footer>
+© 2026 Cheat Engine Remake . All rights reserved.
+</footer>
+
+</body>
+</html>
